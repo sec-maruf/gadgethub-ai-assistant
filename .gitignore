@@ -1,0 +1,26 @@
+# Virtual Environment - NEVER push this
+aiChatbot/
+venv/
+env/
+.env
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Large ML / Torch files
+torch/
+sentence_transformers/
+*.dll
+*.bin
+*.pth
+*.pt
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Streamlit
+.streamlit/
